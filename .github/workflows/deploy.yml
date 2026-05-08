@@ -15,6 +15,10 @@ jobs:
     steps:
     - name: Checkout
       uses: actions/checkout@v4
+    - name: Debug OIDC Token Claims
+      run: |
+      echo "Repo: $GITHUB_REPOSITORY"
+      echo "Ref: $GITHUB_REF"  
 
     # ✅ Authenticate with GCP using WIF
     - id: auth
